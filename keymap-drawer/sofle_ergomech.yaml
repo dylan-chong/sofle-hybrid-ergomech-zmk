@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: sofle_ergomech}
 layers:
-  default: [ESC, '1', '2', '3', '4', '5', '6', '7', '8', '9', '0', BACKSPACE, TAB, Q, W, E, R, T, Y, U, I, O, P, '-', LCTRL, A, S, D, F, G, H, J, K, L, ;, '''', LSHFT,
-    Z, X, C, V, B, N, M, ',', ., /, RSHFT, ESC, misc, LALT, SPACE, LGUI, PLAY, controls, BSPC, symbols, misc, RET, ENTER, RIGHT, UP, LEFT, DOWN]
+  default: [ESC, BRI UP, BRI DN, '3', '4', '5', '6', '7', '8', '9', '0', BACKSPACE, TAB, Q, W, E, R, T, Y, U, I, O, P, '-', LCTRL, A, S, D, F, G, H, J, K, L, ;, '''',
+    LSHFT, Z, X, C, V, B, N, M, ',', ., /, RSHFT, ESC, misc, LALT, SPACE, LGUI, PLAY, controls, BSPC, symbols, misc, RET, ENTER, RIGHT, UP, LEFT, DOWN]
   controls:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
