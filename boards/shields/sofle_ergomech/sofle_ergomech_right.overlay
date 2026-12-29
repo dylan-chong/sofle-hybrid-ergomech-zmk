@@ -33,6 +33,40 @@
         ;
 };
 
+// TEMPORARY PROBE, do not merge: candidate encoder pins act as keys.
+// pin 0 types ENTER, pin 4 types RIGHT, pin 21 types UP.
 &right_encoder {
-    status = "okay";
+    status = "disabled";
+};
+
+/ {
+    chosen {
+        zmk,kscan = &kscan_probe_composite;
+    };
+
+    kscan_probe: kscan_probe {
+        compatible = "zmk,kscan-gpio-direct";
+        wakeup-source;
+        input-gpios
+            = <&pro_micro 0 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
+            , <&pro_micro 4 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
+            , <&pro_micro 21 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
+            ;
+    };
+
+    kscan_probe_composite: kscan_probe_composite {
+        compatible = "zmk,kscan-composite";
+        wakeup-source;
+        rows = <6>;
+        columns = <6>;
+
+        matrix {
+            kscan = <&kscan0>;
+        };
+
+        probe {
+            kscan = <&kscan_probe>;
+            row-offset = <5>;
+        };
+    };
 };
