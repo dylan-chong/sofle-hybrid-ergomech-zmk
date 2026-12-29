@@ -49,7 +49,7 @@ layers:
   - PG DN
   - PG UP
   - END
-  - {t: ▽, type: trans}
+  - APP
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
