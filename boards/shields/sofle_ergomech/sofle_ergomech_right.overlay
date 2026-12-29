@@ -20,7 +20,6 @@
              , <&pro_micro 7 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
              , <&pro_micro 8 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
              , <&pro_micro 9 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
-             , <&pro_micro 20 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
              ;
  
     col-gpios
@@ -34,7 +33,8 @@
 };
 
 // TEMPORARY PROBE, do not merge: candidate encoder pins act as keys.
-// pin 0 types ENTER, pin 4 types RIGHT, pin 21 types UP.
+// pin 0 types ENTER, pin 4 types RIGHT, pin 21 types UP, pin 20 types LEFT.
+// Pin 20 is removed from the matrix rows while probing.
 &right_encoder {
     status = "disabled";
 };
@@ -51,6 +51,7 @@
             = <&pro_micro 0 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
             , <&pro_micro 4 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
             , <&pro_micro 21 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
+            , <&pro_micro 20 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
             ;
     };
 
